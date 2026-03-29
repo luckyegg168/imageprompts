@@ -1,0 +1,28 @@
+{
+  "title": "中國 AI 圖像生成平台能力雷達圖評分",
+  "date": "2026-03-29",
+  "dimensions": [
+    "寫實品質 (Photorealism)",
+    "藝術風格多樣性 (Style Range)",
+    "中文文字渲染 (CN Text Rendering)",
+    "可控性 (Controllability)",
+    "API 成熟度 (API Maturity)",
+    "性價比 (Value/Cost)",
+    "開源友好度 (Open Source)",
+    "生態完整性 (Ecosystem)"
+  ],
+  "platforms": {
+    "Seedream (字節跳動)": [9, 8, 10, 7, 8, 6, 1, 8],
+    "Kolors (快手)": [8, 8, 7, 9, 6, 10, 10, 9],
+    "通義萬相 (阿里巴巴)": [8, 8, 7, 7, 8, 7, 5, 8],
+    "CogView4 (智譜 AI)": [7, 7, 9, 7, 7, 9, 10, 6],
+    "Hunyuan (騰訊)": [7, 7, 6, 7, 6, 9, 8, 5]
+  },
+  "scoring_notes": {
+    "Seedream": "閉源最強中文文字渲染；品質頂級但無法自部署；火山引擎 API 穩定但限中國大陸",
+    "Kolors": "開源生態最完整（ControlNet+IP-Adapter+LoRA+VirtualTryOn）；SDXL 基底略舊但足夠實用",
+    "通義萬相": "全能型圖+視頻+角色平台；阿里雲企業級 API；無特別突出的單項能力",
+    "CogView4": "中文文字渲染開源 SOTA（準確度 0.6969 >> Kolors 0.6094）；Apache 2.0 完全開源；6B 參數上限",
+    "Hunyuan": "騰訊自研 DiT 架構開源；社區活躍度和消費端體驗有待提升"
+  }
+}
