@@ -1,0 +1,93 @@
+{
+  "description": "AI 圖像生成平台能力雷達圖評分（1-10）— 截至 2026-03-29",
+  "dimensions": [
+    "Photorealism （攝影寫實）",
+    "Artistic Style Range（藝術風格多樣性）",
+    "Text Rendering（文字渲染）",
+    "Controllability（可控性）",
+    "API Maturity（API 成熟度）",
+    "Value / Cost（性價比）",
+    "Character Consistency（角色一致性）",
+    "Speed（生成速度）"
+  ],
+  "platforms": {
+    "GPT Image 1.5 (OpenAI)": {
+      "scores": [8, 7, 7, 6, 9, 8, 6, 7],
+      "notes": "自然語言 prompt 最易用；多輪對話式編輯；API 完善；mini 版性價比極高；無 ControlNet/negative prompt"
+    },
+    "Midjourney V7": {
+      "scores": [9, 10, 5, 7, 2, 6, 8, 7],
+      "notes": "美學品質和風格多樣性業界頂尖；--sref/--cref 獨門功能；無公開 API 嚴重扣分"
+    },
+    "Nano Banana Pro (Gemini 3 Pro Image)": {
+      "scores": [8, 7, 8, 7, 9, 7, 8, 7],
+      "notes": "API 最成熟（Google 生態）；多模態對話式編輯加分；4K 支援但定價較高"
+    },
+    "Gemini 2.5 Flash Image": {
+      "scores": [7, 6, 7, 6, 9, 9, 6, 8],
+      "notes": "性價比極佳 ($0.039/張)；速度快；品質略遜於 Pro"
+    },
+    "Imagen 4": {
+      "scores": [8, 6, 8, 5, 8, 8, 5, 8],
+      "notes": "Google 傳統 diffusion 模型；文字渲染優秀；控制選項較少"
+    },
+    "Grok Imagine / Aurora (xAI)": {
+      "scores": [7, 6, 6, 5, 7, 9, 4, 8],
+      "notes": "定價簡單透明 $0.02；比例選項最多（含手機極端比例）；功能較基礎"
+    },
+    "Luma Photon-1": {
+      "scores": [7, 7, 5, 7, 7, 8, 8, 7],
+      "notes": "角色/風格一致性好；Webhook 支援；解析度僅 1080p"
+    },
+    "Luma Photon Flash-1": {
+      "scores": [6, 6, 4, 6, 7, 10, 7, 9],
+      "notes": "業界最低價 $0.004/張；速度極快；品質有取捨"
+    },
+    "FLUX.2 [max]": {
+      "scores": [9, 8, 9, 9, 8, 5, 9, 6],
+      "notes": "最高品質；Grounding search；多參考圖（10張）；價格最高"
+    },
+    "FLUX.2 [pro]": {
+      "scores": [9, 8, 8, 8, 8, 7, 9, 7],
+      "notes": "品質與成本平衡最佳的生產級模型"
+    },
+    "FLUX.2 [klein] 4B": {
+      "scores": [7, 6, 6, 6, 7, 9, 6, 10],
+      "notes": "次秒推論；Apache 2.0 開源；可本地部署（13GB VRAM）"
+    },
+    "Stable Diffusion (生態系)": {
+      "scores": [7, 9, 5, 10, 5, 10, 7, 6],
+      "notes": "最高可控性（ControlNet/LoRA/Negative Prompt 完整生態）；完全免費本地使用"
+    },
+    "Ideogram 3.0": {
+      "scores": [8, 7, 10, 7, 6, 7, 7, 7],
+      "notes": "文字渲染業界第一；Magic Fill 優秀；API 文件品質待改善"
+    },
+    "Recraft V4 Pro": {
+      "scores": [9, 9, 9, 7, 7, 7, 5, 6],
+      "notes": "設計品味最強；唯一可生成 SVG 向量；SOC 2 認證；4MP 輸出"
+    },
+    "Adobe Firefly (Image5)": {
+      "scores": [7, 7, 7, 6, 7, 6, 7, 7],
+      "notes": "商用版權安全性業界最高；Adobe 生態整合；Custom Models 自訓練；多模型平台；定價偏高"
+    },
+    "Leonardo AI (Lucid Origin)": {
+      "scores": [7, 8, 7, 8, 8, 8, 6, 7],
+      "notes": "多模型市場最豐富（80+模型）；完整 API+SDK+MCP；Image Guidance=ControlNet 等效；Relaxed 無限生成"
+    },
+    "Playground v3": {
+      "scores": [6, 7, 10, 5, 2, 7, 4, 7],
+      "notes": "文字渲染與 Ideogram 並列頂尖（82%）；DPG-bench 最高分；無 API/inpainting/img2img；純設計導向"
+    }
+  },
+  "scoring_criteria": {
+    "Photorealism": "攝影級寫實品質、皮膚紋理、光影準確度、物理正確性",
+    "Artistic Style Range": "風格多樣性、從寫實到抽象到向量的覆蓋範圍",
+    "Text Rendering": "圖中文字的清晰度、拼寫準確度、排版複雜度支援",
+    "Controllability": "Negative prompt、ControlNet、pose guidance、色碼匹配、結構化 prompt 等精細控制能力",
+    "API Maturity": "SDK 語言支援、文件品質、穩定性、速率限制、批次 API",
+    "Value / Cost": "相同品質下的單張成本效益（10=免費/極低成本）",
+    "Character Consistency": "跨圖角色一致性的可靠度",
+    "Speed": "從提交到取得結果的速度（10=次秒級）"
+  }
+}
